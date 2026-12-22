@@ -69,7 +69,6 @@ h2 i{font-style:normal;color:var(--p2);font-family:Consolas,monospace;font-size:
 .card:hover{border-color:var(--p2);box-shadow:0 0 40px #a855f755}
 .card h3{font-size:19px;margin-bottom:8px;transform:translateZ(30px)}
 .card p{color:var(--mut);font-size:15px;transform:translateZ(14px)}
-.card .ic{font-size:30px;display:block;margin-bottom:10px;transform:translateZ(50px);filter:drop-shadow(0 0 10px var(--p2))}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;perspective:1000px}
 
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -129,10 +128,10 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
     <div>
       <span class="tag">&gt; sistema: Windows 10 · x64</span><br>
       <h1 class="glitch" data-t="LagOS">LagOS</h1>
-      <p class="sub">Optimizador gratuito para Windows. <b>Desactiva servicios innecesarios, endurece la privacidad y libera espacio</b>, con copia de seguridad antes de cada cambio para poder deshacerlo.</p>
-      <a class="btn" id="dl1" href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.1.0/LagOS-v1.1.0-win-x64.zip" download>⬇ INSTALAR LagOS</a>
+      <p class="sub">Un optimizador gratis para Windows. <b>Apaga servicios que no usas, cierra la llave a la telemetría y te devuelve espacio en disco.</b> Antes de cada cambio guarda una copia, así que siempre puedes volver atrás.</p>
+      <a class="btn" id="dl1" href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.1.0/LagOS-v1.1.0-win-x64.zip" download>INSTALAR LagOS</a>
       <a class="btn ghost" href="https://github.com/edisdevv/WindowsOptimizer" target="_blank" rel="noopener">VER REPOSITORIO</a>
-      <p class="meta">v1.1.0 · gratis · código abierto (MIT) · ~90 MB, no requiere instalar .NET</p>
+      <p class="meta">v1.1.0 · gratis · código abierto (MIT) · ~90 MB, no necesitas instalar .NET</p>
     </div>
     <div class="stage"><div class="logo3d" id="logo3d"><img src="img/logo.png" alt="Logo de LagOS, un murciélago morado"></div></div>
   </div>
@@ -142,11 +141,11 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
 <section id="que">
   <div class="wrap rv">
     <h2><i>// 01 · QUÉ ES</i>Para qué sirve</h2>
-    <p class="lead">LagOS es una aplicación de escritorio para <b>Windows 10 (64 bits)</b> que reúne en un solo lugar los ajustes que normalmente están repartidos por el sistema: qué servicios corren en segundo plano, qué datos envía Windows y cuánto espacio ocupa la basura acumulada. Todo con avisos claros y reversible.</p>
+    <p class="lead">LagOS es una app de escritorio para <b>Windows 10 (64 bits)</b> que junta en un solo lugar cosas que Windows tiene desperdigadas: qué servicios corren de fondo, qué datos manda el sistema y cuánta basura se te acumuló. Te avisa de lo que hace y todo se puede deshacer.</p>
     <div class="info">
-      <div class="card"><span class="ic">🖥️</span><h3>Sistema</h3><p>Solo Windows 10, 64 bits. Probada en la build 19045. Windows 11 no está probado.</p></div>
-      <div class="card"><span class="ic">🎯</span><h3>Objetivo</h3><p>Menos procesos en segundo plano, menos telemetría y más espacio libre, sin tocar lo crítico del sistema.</p></div>
-      <div class="card"><span class="ic">🛡️</span><h3>Seguro</h3><p>Punto de restauración automático, historial de cambios y botones para revertir cada ajuste.</p></div>
+      <div class="card"><h3>Sistema</h3><p>Solo Windows 10 de 64 bits. La probé en la build 19045. En Windows 11 no la he probado.</p></div>
+      <div class="card"><h3>Objetivo</h3><p>Menos cosas corriendo de fondo, menos telemetría y más espacio libre, sin meterse con lo importante del sistema.</p></div>
+      <div class="card"><h3>Seguro</h3><p>Crea un punto de restauración solo, guarda un historial de cambios y cada ajuste tiene su botón para revertirlo.</p></div>
     </div>
   </div>
 </section>
@@ -154,19 +153,19 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
 <section id="funciones">
   <div class="wrap rv">
     <h2><i>// 02 · FUNCIONES</i>Qué puedes hacer</h2>
-    <p class="lead">Once secciones, cada una con una tarea concreta.</p>
+    <p class="lead">Son once secciones, cada una hace lo suyo.</p>
     <div class="grid3">
-      <div class="card"><span class="ic">⚡</span><h3>Atajo de optimización</h3><p>Optimización completa, solo de servicios o solo de privacidad, en un clic.</p></div>
-      <div class="card"><span class="ic">🎮</span><h3>Perfiles</h3><p>Gaming y Trabajo: desactivan servicios, aplican tweaks de PowerShell y plan de energía de máximo rendimiento. Muestran los comandos y se revierten.</p></div>
-      <div class="card"><span class="ic">⚙️</span><h3>Servicios</h3><p>Lista de servicios opcionales con etiqueta Recomendado u Opcional. Tú eliges cuáles desactivar. Muestra el uso de RAM en vivo.</p></div>
-      <div class="card"><span class="ic">🔒</span><h3>Privacidad</h3><p>Telemetría, ubicación, historial de actividad y más, con interruptores y valores recomendados.</p></div>
-      <div class="card"><span class="ic">♻️</span><h3>Restaurar</h3><p>Crea puntos de restauración, vuelve a uno, gestiona copias de seguridad y revisa el historial de cambios.</p></div>
-      <div class="card"><span class="ic">💾</span><h3>Almacenamiento</h3><p>Borra caché y temporales, y desinstala programas limpiando carpetas y registro.</p></div>
-      <div class="card"><span class="ic">📊</span><h3>Información</h3><p>CPU, RAM, disco y versión de Windows con gráficos.</p></div>
-      <div class="card"><span class="ic">🧰</span><h3>Herramientas</h3><p>Ajustes de registro reversibles, reparaciones (SFC, DISM, DNS, red) y accesos a paneles clásicos.</p></div>
-      <div class="card"><span class="ic">📦</span><h3>Programas</h3><p>Más de 30 apps (VPN, Obsidian, navegadores, utilidades…) instaladas con winget en un clic.</p></div>
-      <div class="card"><span class="ic">⏰</span><h3>Programador</h3><p>Tareas automáticas de Windows para limpiar caché o crear puntos de restauración a diario, semanal o al iniciar sesión.</p></div>
-      <div class="card"><span class="ic">🎨</span><h3>Configuración</h3><p>Tema oscuro o claro, punto de restauración automático y más.</p></div>
+      <div class="card"><h3>Atajo de optimización</h3><p>Optimización completa, solo servicios o solo privacidad, con un clic.</p></div>
+      <div class="card"><h3>Perfiles</h3><p>Gaming y Trabajo: apagan servicios, aplican tweaks de PowerShell y ponen el plan de energía en máximo rendimiento. Puedes ver los comandos y revertirlo cuando quieras.</p></div>
+      <div class="card"><h3>Servicios</h3><p>Lista de servicios opcionales marcados como Recomendado u Opcional. Tú decides cuáles apagar, y ves cuánta RAM gasta cada uno en vivo.</p></div>
+      <div class="card"><h3>Privacidad</h3><p>Telemetría, ubicación, historial de actividad y más, con interruptores y valores recomendados.</p></div>
+      <div class="card"><h3>Restaurar</h3><p>Crea puntos de restauración, vuelve a uno, maneja tus copias de seguridad y mira el historial de cambios.</p></div>
+      <div class="card"><h3>Almacenamiento</h3><p>Borra caché y temporales, y desinstala programas sin dejar carpetas ni restos en el registro.</p></div>
+      <div class="card"><h3>Información</h3><p>CPU, RAM, disco y versión de Windows, con gráficos.</p></div>
+      <div class="card"><h3>Herramientas</h3><p>Ajustes de registro reversibles, reparaciones (SFC, DISM, DNS, red) y atajos a los paneles clásicos de Windows.</p></div>
+      <div class="card"><h3>Programas</h3><p>Más de 30 apps (VPN, Obsidian, navegadores, utilidades…) que se instalan con winget con un clic.</p></div>
+      <div class="card"><h3>Programador</h3><p>Deja tareas programadas para limpiar la caché o crear puntos de restauración todos los días, cada semana o al iniciar sesión.</p></div>
+      <div class="card"><h3>Configuración</h3><p>Tema oscuro o claro, punto de restauración automático y poco más.</p></div>
     </div>
   </div>
 </section>
@@ -174,7 +173,7 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
 <section id="servicios">
   <div class="wrap rv">
     <h2><i>// 03 · SERVICIOS</i>Qué servicios gestiona</h2>
-    <p class="lead">Solo ofrece desactivar servicios conocidos y no críticos. Los esenciales de Windows no aparecen.</p>
+    <p class="lead">Solo te deja apagar servicios conocidos que no son críticos. Los esenciales de Windows ni aparecen.</p>
     <div class="svc">
       <ul>
         <li><b>Telemetría:</b> DiagTrack, dmwappushservice</li>
@@ -186,7 +185,7 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
         <li><b>Red opcional:</b> SSDP, UPnP, WebClient</li>
         <li><b>Cartera y teléfono:</b> WalletService, PhoneSvc</li>
         <li><b>Otros:</b> Archivos sin conexión, Smart Card, seguimiento de vínculos</li>
-        <li><b>Reversible:</b> cada servicio desactivado aparece en una lista con botón Activar</li>
+        <li><b>Reversible:</b> todo servicio que apagas queda en una lista con su botón Activar</li>
       </ul>
     </div>
   </div>
@@ -195,7 +194,7 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
 <section id="capturas">
   <div class="wrap rv">
     <h2><i>// 04 · CAPTURAS</i>Así se ve</h2>
-    <p class="lead">Toca una imagen para verla en grande.</p>
+    <p class="lead">Haz clic en una imagen para verla grande.</p>
     <div class="shots">
       <div class="shot"><img src="img/dashboard.png" alt="Panel principal" loading="lazy"><span>dashboard</span></div>
       <div class="shot"><img src="img/perfiles.png" alt="Sección Perfiles" loading="lazy"><span>perfiles</span></div>
@@ -213,9 +212,9 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
   <div class="wrap rv">
     <div class="box">
       <h2><i>// 05 · DESCARGA</i>Instala LagOS</h2>
-      <p>Descarga el .zip, descomprímelo y abre LagOS.exe. Se abre siempre como administrador: acepta el aviso de Windows.</p>
-      <a class="btn" href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.1.0/LagOS-v1.1.0-win-x64.zip" download>⬇ INSTALAR LagOS</a>
-      <p class="warn">Windows SmartScreen puede avisar porque la app no está firmada. Elige "Más información" y luego "Ejecutar de todas formas". Revisa el código en el repositorio si dudas.</p>
+      <p>Baja el .zip, descomprímelo y abre LagOS.exe. Siempre pide permisos de administrador, así que acepta el aviso de Windows.</p>
+      <a class="btn" href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.1.0/LagOS-v1.1.0-win-x64.zip" download>INSTALAR LagOS</a>
+      <p class="warn">Es posible que SmartScreen se queje porque la app no está firmada. Dale a "Más información" y luego a "Ejecutar de todas formas". Si dudas, el código está abierto en el repositorio.</p>
     </div>
   </div>
 </section>
@@ -226,7 +225,7 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
     <a href="https://github.com/edisdevv" target="_blank" rel="noopener">Perfil de GitHub · edisdevv</a>
     <a href="https://github.com/edisdevv/WindowsOptimizer" target="_blank" rel="noopener">Repositorio · WindowsOptimizer</a>
   </div>
-  App hecha por Alonso Lagos · Licencia MIT · Si te sirve, deja una ⭐ en el repositorio
+  Hecha por Alonso Lagos · Licencia MIT · Si te sirvió, regálale una estrella al repositorio
 </footer>
 
 <div id="lb"><img alt=""></div>
