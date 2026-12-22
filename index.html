@@ -86,6 +86,21 @@ h2 i{font-style:normal;color:var(--p2);font-family:Consolas,monospace;font-size:
 #lb img{max-width:100%;max-height:100%;border:1px solid var(--p2);box-shadow:0 0 60px #a855f788}
 #lb.on{display:flex}
 
+/* acordeón */
+section{padding:28px 0 0}
+.dl{padding-top:60px}
+.acc{background:linear-gradient(160deg,#1a0f33cc,#0d0719cc);border:1px solid #a855f744;
+  clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px));transition:border-color .25s,box-shadow .25s,filter .25s}
+.acc:hover,.acc[open]{border-color:var(--p2);filter:drop-shadow(0 0 22px #a855f755)}
+.acc summary{list-style:none;cursor:pointer;padding:22px 64px 12px 28px;position:relative;user-select:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary h2{margin:0}
+.acc summary::after{content:"+";position:absolute;right:28px;top:50%;transform:translateY(-50%);font:900 34px Consolas,monospace;color:var(--p2);
+  text-shadow:0 0 14px var(--p2);transition:transform .3s}
+.acc[open] summary::after{transform:translateY(-50%) rotate(45deg);color:var(--mag);text-shadow:0 0 14px var(--mag)}
+.acc .body{padding:8px 28px 30px;animation:open .45s ease-out}
+@keyframes open{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+
 .dl{text-align:center;padding-bottom:90px}
 .dl .box{border:1px solid #a855f755;background:linear-gradient(160deg,#1a0f33dd,#0d0719dd);padding:56px 24px;
   clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px))}
@@ -140,19 +155,19 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
 <main>
 <section id="que">
   <div class="wrap rv">
-    <h2><i>// 01 · QUÉ ES</i>Para qué sirve</h2>
+    <details class="acc" open><summary><h2><i>// 01 · QUÉ ES</i>Para qué sirve</h2></summary><div class="body">
     <p class="lead">LagOS es una app de escritorio para <b>Windows 10 (64 bits)</b> que junta en un solo lugar cosas que Windows tiene desperdigadas: qué servicios corren de fondo, qué datos manda el sistema y cuánta basura se te acumuló. Te avisa de lo que hace y todo se puede deshacer.</p>
     <div class="info">
       <div class="card"><h3>Sistema</h3><p>Solo Windows 10 de 64 bits. La probé en la build 19045. En Windows 11 no la he probado.</p></div>
       <div class="card"><h3>Objetivo</h3><p>Menos cosas corriendo de fondo, menos telemetría y más espacio libre, sin meterse con lo importante del sistema.</p></div>
       <div class="card"><h3>Seguro</h3><p>Crea un punto de restauración solo, guarda un historial de cambios y cada ajuste tiene su botón para revertirlo.</p></div>
-    </div>
+    </div></div></details>
   </div>
 </section>
 
 <section id="funciones">
   <div class="wrap rv">
-    <h2><i>// 02 · FUNCIONES</i>Qué puedes hacer</h2>
+    <details class="acc"><summary><h2><i>// 02 · FUNCIONES</i>Qué puedes hacer</h2></summary><div class="body">
     <p class="lead">Son once secciones, cada una hace lo suyo.</p>
     <div class="grid3">
       <div class="card"><h3>Atajo de optimización</h3><p>Optimización completa, solo servicios o solo privacidad, con un clic.</p></div>
@@ -166,13 +181,13 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
       <div class="card"><h3>Programas</h3><p>Más de 30 apps (VPN, Obsidian, navegadores, utilidades…) que se instalan con winget con un clic.</p></div>
       <div class="card"><h3>Programador</h3><p>Deja tareas programadas para limpiar la caché o crear puntos de restauración todos los días, cada semana o al iniciar sesión.</p></div>
       <div class="card"><h3>Configuración</h3><p>Tema oscuro o claro, punto de restauración automático y poco más.</p></div>
-    </div>
+    </div></div></details>
   </div>
 </section>
 
 <section id="servicios">
   <div class="wrap rv">
-    <h2><i>// 03 · SERVICIOS</i>Qué servicios gestiona</h2>
+    <details class="acc"><summary><h2><i>// 03 · SERVICIOS</i>Qué servicios gestiona</h2></summary><div class="body">
     <p class="lead">Solo te deja apagar servicios conocidos que no son críticos. Los esenciales de Windows ni aparecen.</p>
     <div class="svc">
       <ul>
@@ -187,13 +202,13 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
         <li><b>Otros:</b> Archivos sin conexión, Smart Card, seguimiento de vínculos</li>
         <li><b>Reversible:</b> todo servicio que apagas queda en una lista con su botón Activar</li>
       </ul>
-    </div>
+    </div></div></details>
   </div>
 </section>
 
 <section id="capturas">
   <div class="wrap rv">
-    <h2><i>// 04 · CAPTURAS</i>Así se ve</h2>
+    <details class="acc"><summary><h2><i>// 04 · CAPTURAS</i>Así se ve</h2></summary><div class="body">
     <p class="lead">Haz clic en una imagen para verla grande.</p>
     <div class="shots">
       <div class="shot"><img src="img/dashboard.png" alt="Panel principal" loading="lazy"><span>dashboard</span></div>
@@ -204,7 +219,7 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
       <div class="shot"><img src="img/almacenamiento.png" alt="Sección Almacenamiento" loading="lazy"><span>almacenamiento</span></div>
       <div class="shot"><img src="img/programas.png" alt="Sección Programas" loading="lazy"><span>programas</span></div>
       <div class="shot"><img src="img/programador.png" alt="Sección Programador" loading="lazy"><span>programador</span></div>
-    </div>
+    </div></div></details>
   </div>
 </section>
 
@@ -274,6 +289,11 @@ document.querySelectorAll('.shot').forEach(c=>tilt(c,10,1.04));
 // ---------- aparecer al hacer scroll ----------
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
+// ---------- abrir el panel al ir a su ancla ----------
+function openHash(){const d=document.querySelector(location.hash+' details');if(d)d.open=true}
+addEventListener('hashchange',openHash);openHash();
+document.querySelectorAll('nav a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const d=document.querySelector(a.getAttribute('href')+' details');if(d)d.open=true}));
 
 // ---------- visor de imágenes ----------
 const lb=document.getElementById('lb');
