@@ -107,8 +107,11 @@ section{padding:28px 0 0}
 .dl p{color:var(--mut);margin:12px auto 28px;max-width:560px}
 .warn{font-size:13px;margin-top:18px;color:#caa7ff}
 .dl .old{margin-top:24px;padding:32px 24px}
-.old ul{list-style:none;max-width:420px;margin:0 auto}
-.old li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #a855f722}
+.old>ul{list-style:none;max-width:760px;margin:0 auto;text-align:left}
+.old>ul>li{display:grid;grid-template-columns:180px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid #a855f722}
+.old>ul>li>div b{display:block;margin-bottom:6px}
+.old ul ul{padding-left:18px;color:var(--mut);font-size:14px}
+@media(max-width:600px){.old>ul>li{grid-template-columns:1fr;gap:8px}}
 .old a{color:var(--p3);text-decoration:none;font-weight:700}
 .old a:hover{color:#fff;text-shadow:0 0 12px var(--p2)}
 
@@ -237,12 +240,25 @@ footer .links a:hover{text-shadow:0 0 12px var(--p2);color:#fff}
       <p class="warn">Es posible que SmartScreen se queje porque la app no está firmada. Dale a "Más información" y luego a "Ejecutar de todas formas". Si dudas, el código está abierto en el repositorio.</p>
     </div>
     <div class="box old">
-      <h3>Versiones anteriores</h3>
-      <p>Si la última te da problemas, puedes bajar una anterior. No reciben arreglos.</p>
+      <h3>Versiones y novedades</h3>
+      <p>Si la última te da problemas, puedes bajar una anterior. Las anteriores no reciben arreglos.</p>
       <ul>
-        <li><b>v1.2.0</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.2.0/LagOS-v1.2.0-win-x64.zip" download>Descargar .zip</a></li>
-        <li><b>v1.1.0</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.1.0/LagOS-v1.1.0-win-x64.zip" download>Descargar .zip</a></li>
-        <li><b>v1.0.0</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.0.0/LagOS-v1.0.0-win-x64.zip" download>Descargar .zip</a></li>
+        <li>
+          <div><b>v1.3.0 (actual)</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.3.0/LagOS-v1.3.0-win-x64.zip" download>Descargar .zip</a></div>
+          <ul><li>Deshacer todo: vuelve servicios, ajustes, perfiles, privacidad e inicio a como estaban</li><li>Reaplica tus ajustes tras una actualización grande de Windows</li><li>Aviso de Windows al terminar el Modo guiado</li><li>Nueva apariencia con los colores del logo</li></ul>
+        </li>
+        <li>
+          <div><b>v1.2.0</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.2.0/LagOS-v1.2.0-win-x64.zip" download>Descargar .zip</a></div>
+          <ul><li>Modo guiado de 16 preguntas</li><li>110 ajustes avanzados, preajustes y buscador</li><li>Apps de la Tienda e Inicio de Windows</li><li>169 programas para instalar y app en inglés</li></ul>
+        </li>
+        <li>
+          <div><b>v1.1.0</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.1.0/LagOS-v1.1.0-win-x64.zip" download>Descargar .zip</a></div>
+          <ul><li>Perfiles Gaming y Trabajo</li><li>Programador de tareas automáticas</li><li>36 programas para instalar</li><li>El ejecutable pasa a llamarse LagOS.exe</li></ul>
+        </li>
+        <li>
+          <div><b>v1.0.0</b><a href="https://github.com/edisdevv/WindowsOptimizer/releases/download/v1.0.0/LagOS-v1.0.0-win-x64.zip" download>Descargar .zip</a></div>
+          <ul><li>Primera versión</li><li>Servicios, privacidad, restauración y almacenamiento</li><li>Información del equipo, herramientas y programas</li></ul>
+        </li>
       </ul>
     </div>
   </div>
